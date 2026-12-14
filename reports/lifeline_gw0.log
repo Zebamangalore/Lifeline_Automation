@@ -1,0 +1,498 @@
+2026-11-30 11:42:28 INFO    ==================== TEST START: tests/test_client_create.py::test_create_form_has_all_fields[chromium]
+2026-11-30 11:42:31 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:42:31 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:42:31 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:42:37 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:42:37 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:42:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:42:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:42:40 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:40 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:41 INFO    TEST CALL [tests/test_client_create.py::test_create_form_has_all_fields[chromium]]: PASSED
+2026-11-30 11:42:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:41 INFO    ==================== TEST START: tests/test_client_create.py::test_status_dropdown_options[chromium]
+2026-11-30 11:42:42 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:42:42 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:42:42 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:42:46 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:42:46 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:42:47 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:48 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:48 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:42:48 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:42:49 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:49 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:49 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:42:51 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:42:52 INFO    TEST CALL [tests/test_client_create.py::test_status_dropdown_options[chromium]]: PASSED
+2026-11-30 11:42:52 INFO    ==================== TEST START: tests/test_client_create.py::test_empty_submit_flags_all_mandatory_fields[chromium]
+2026-11-30 11:42:53 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:42:53 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:42:53 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:42:57 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:42:57 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:42:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:42:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:42:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:42:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:00 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:01 INFO    TEST CALL [tests/test_client_create.py::test_empty_submit_flags_all_mandatory_fields[chromium]]: PASSED
+2026-11-30 11:43:02 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Name]
+2026-11-30 11:43:03 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:43:03 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:43:03 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:43:06 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:43:06 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:43:07 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:43:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:43:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:09 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:09 INFO    Filling the form, attempt 1/3: name='None' (11 fields)
+2026-11-30 11:43:09 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:10 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:43:11 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:43:19 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Name]]: PASSED
+2026-11-30 11:43:20 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Code]
+2026-11-30 11:43:21 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:43:21 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:43:21 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:43:24 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:43:24 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:43:25 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:25 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:43:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:43:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:27 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:27 INFO    Filling the form, attempt 1/3: name='AutoTest Client 11301143273c1' (11 fields)
+2026-11-30 11:43:29 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:43:29 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:43:37 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Code]]: PASSED
+2026-11-30 11:43:38 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Status]
+2026-11-30 11:43:39 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:43:39 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:43:39 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:43:42 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:43:42 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:43:43 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:43:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:43:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:45 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:45 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114345bdf' (11 fields)
+2026-11-30 11:43:45 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:43:46 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:43:47 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:43:53 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Status]]: PASSED
+2026-11-30 11:43:54 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Size]
+2026-11-30 11:43:55 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:43:55 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:43:55 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:43:58 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:43:58 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:43:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:00 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:00 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:00 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:44:00 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:01 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114401b7a' (11 fields)
+2026-11-30 11:44:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:02 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:44:02 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:10 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Size]]: PASSED
+2026-11-30 11:44:10 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Industry]
+2026-11-30 11:44:11 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:44:11 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:44:11 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:44:14 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:44:15 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:44:15 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:16 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:17 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:17 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:44:17 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:17 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:17 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:18 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114418dc1' (11 fields)
+2026-11-30 11:44:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:44:26 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Industry]]: PASSED
+2026-11-30 11:44:27 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Website]
+2026-11-30 11:44:28 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:44:28 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:44:28 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:44:31 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:44:31 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:44:32 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:33 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:33 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:33 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:44:33 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:34 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114434699' (11 fields)
+2026-11-30 11:44:34 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:34 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:35 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:35 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:44:43 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Website]]: PASSED
+2026-11-30 11:44:44 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Signing Name]
+2026-11-30 11:44:45 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:44:45 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:44:45 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:44:48 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:44:48 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:44:49 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:49 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:44:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:44:52 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114452c33' (11 fields)
+2026-11-30 11:44:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:44:54 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:45:01 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Signing Name]]: PASSED
+2026-11-30 11:45:02 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Planned Start Date]
+2026-11-30 11:45:03 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:45:03 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:45:03 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:45:06 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:45:06 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:45:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:45:08 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:45:09 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:09 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:10 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:11 INFO    Filling the form, attempt 1/3: name='AutoTest Client 113011451186c' (11 fields)
+2026-11-30 11:45:12 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:45:12 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:45:20 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Planned Start Date]]: PASSED
+2026-11-30 11:45:21 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Newpage Account Manager]
+2026-11-30 11:45:22 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:45:22 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:45:22 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:45:24 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:45:25 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:45:25 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:45:27 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:45:27 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:27 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:27 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:28 INFO    Filling the form, attempt 1/3: name='AutoTest Client 11301145288f0' (11 fields)
+2026-11-30 11:45:29 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:45:29 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:45:35 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Newpage Account Manager]]: PASSED
+2026-11-30 11:45:36 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Delivery Manager]
+2026-11-30 11:45:37 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:45:37 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:45:37 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:45:40 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:45:40 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:45:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:42 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:42 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:42 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:45:42 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:45:43 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:43 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:43 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114543da7' (11 fields)
+2026-11-30 11:45:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:45:45 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:45:52 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Delivery Manager]]: PASSED
+2026-11-30 11:45:53 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Sales POC]
+2026-11-30 11:45:54 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:45:54 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:45:54 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:45:56 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:45:57 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:45:57 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:45:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:45:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:45:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:00 INFO    Filling the form, attempt 1/3: name='AutoTest Client 11301146005af' (11 fields)
+2026-11-30 11:46:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:46:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:46:08 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Sales POC]]: PASSED
+2026-11-30 11:46:09 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Billing Name]
+2026-11-30 11:46:10 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:46:10 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:46:10 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:46:13 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:46:13 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:46:14 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:14 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:46:15 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:46:15 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:16 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:16 INFO    Filling the form, attempt 1/3: name='AutoTest Client 113011461697c' (11 fields)
+2026-11-30 11:46:16 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:17 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:17 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:46:18 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:46:25 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Billing Name]]: PASSED
+2026-11-30 11:46:26 INFO    ==================== TEST START: tests/test_client_create.py::test_description_max_length[chromium]
+2026-11-30 11:46:27 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:46:27 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:46:27 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:46:30 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:46:30 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:46:31 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:32 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:32 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:46:32 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:46:33 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:34 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:34 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114634732' (12 fields)
+2026-11-30 11:46:34 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:34 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:46:35 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:46:44 INFO    TEST CALL [tests/test_client_create.py::test_description_max_length[chromium]]: PASSED
+2026-11-30 11:46:44 INFO    ==================== TEST START: tests/test_client_create.py::test_attachment_shows_file_name[chromium]
+2026-11-30 11:46:45 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:46:45 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:46:46 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:46:49 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:46:49 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:46:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:51 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:46:51 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:46:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:46:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:46:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:46:54 INFO    TEST CALL [tests/test_client_create.py::test_attachment_shows_file_name[chromium]]: PASSED
+2026-11-30 11:46:55 INFO    ==================== TEST START: tests/test_client_create.py::test_create_with_all_fields[chromium]
+2026-11-30 11:46:56 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:46:56 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:46:56 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:46:59 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:46:59 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:47:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:47:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:02 INFO    Filling the form, attempt 1/3: name='AutoTest Client 11301147023c4' (30 fields)
+2026-11-30 11:47:03 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:03 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:03 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:03 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:04 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:47:11 INFO    Switch: wants True, now False - click the visible switch
+2026-11-30 11:47:18 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/clients
+2026-11-30 11:47:20 INFO    Write answer: HTTP 201 POST https://dev-api-lifeline.newpage.io/clients {'id': '...', 'keka_id': '...', 'code': 'AT1130114702519', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:47:20 INFO    Create request: status=201 answer={'id': 259, 'keka_id': None, 'code': 'AT1130114702519', 'name': 'AutoTest Client 11301147023c4', 'address': {'zip': '01000-000', 'city': 'Sao Paulo', 'state': 'SP', 'country_code': 'BR', 'address_line write requests=['POST https://dev-api-lifeline.newpage.io/clients']
+2026-11-30 11:47:21 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/s3-presigned
+2026-11-30 11:47:24 INFO    Write request sent: PUT https://np360-uploads-dev.s3.us-east-1.amazonaws.com/clients/259/sample.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIA6EAW4RLKGNVGXFOO%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T061724Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEE8aCXVzLWVhc3QtMSJGMEQCIHoX1XauW%2FRoo4YcE5lRVtAGIdHsHHN5oHfdf3GDkV%2FLAiBg9V88Xb9m1yi1Ej5TzYT0YiKV5LwL1UqVs%2BplxIA80SqQBAgXEAUaDDk3MDcxMDYxNjc4OCIMHXXhiDpAHGzMMpojKu0DEdbRXlwDu2Hg1OoJOzrECg0w83Rnj8o6ttbKhY%2B%2FGgucEiehVbwP866jb4ZHo2%2BuuCpUdTpff9mKgJaW%2Bvwny%2BLc6O%2BMzZL1YVJzGPC2GMKssQOZRW%2BTOduA98Et3Hz7RO44DKhtyNqImaKDOvs6KoiEAyl4%2FiMkPsFMyHCZbwmeHL4atE6%2FtFD8oepcgW5hridiNieyA6%2FldtbimnlLrFh7IqeL%2BWC4oaobTvIM7VfUOdH3Ed3RVcwVPtTF2bQMDVvzSAuShl%2FCz0T46UxxtA4cYd%2FR1yTL%2FPdlgGAamP0MGU875kDxQKFmWHsX%2BXtWIFU4tuj6cFcAE0M3dCAzNLM8hk4ztkVzE%2Bo8Z0byr1SE%2FUzaO%2B9HYsyfWhJ%2FXNFk9m4QcdpMQvQQXRnzINY8cijnAnDKgaazh9oZpzpkr8bXFUM%2B%2FCQPspf0mJaDDUe3CnXvxhVxWCuf%2BneQKKn9wV67rmzy64g%2FI4ufvd5hTJmMIXsj2ewB9yiHMKULopMC4Q1gO2e0Hj5QiMyIHZfdbDzrZMNSon8Wk5cTTx9QMKgV51ZXu%2Bg1x5jmRcqT%2F0hJ94%2Bi3pzk71y%2Fm8wlN%2FgJja%2FoJIduIQL7bXO4SzsJ5bKXyp%2F%2BAe8zl0IM3U4UVRITpCzMwXYRz6aQZfybLDDxqbTYBjqjARh9h453Xe0JGP%2BRMzCCFWmOTETTayrizxluXPy3tjiNaNLtjnqZHBYvZW70%2BOTqnyzzmrPx%2FQygxbezjHpA0NSwOWnUHDRvYrE6%2BOZZgE7EQW%2FL1Jkq60yWTSXewxsKlLkz0yoqPRwU33QG0aTZUvFmglA3w7wfqc7EWyBUwlAtPtI1h30MUxHUQWOXwkXOkEzwGNv9Ja%2BQruRxwnvhzxlrGS4%3D&X-Amz-Signature=b3870a86d6913ef207038b61733313d6fbfa5047dc73f1e62b8e12e6355e0700&X-Amz-SignedHeaders=host&x-id=PutObject
+2026-11-30 11:47:24 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/s3-presigned {'url': '...', 'key': '...'}
+2026-11-30 11:47:26 INFO    Write answer: HTTP 200 PUT https://np360-uploads-dev.s3.us-east-1.amazonaws.com/clients/259/sample.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=ASIA6EAW4RLKGNVGXFOO%2F20261130%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261130T061724Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEE8aCXVzLWVhc3QtMSJGMEQCIHoX1XauW%2FRoo4YcE5lRVtAGIdHsHHN5oHfdf3GDkV%2FLAiBg9V88Xb9m1yi1Ej5TzYT0YiKV5LwL1UqVs%2BplxIA80SqQBAgXEAUaDDk3MDcxMDYxNjc4OCIMHXXhiDpAHGzMMpojKu0DEdbRXlwDu2Hg1OoJOzrECg0w83Rnj8o6ttbKhY%2B%2FGgucEiehVbwP866jb4ZHo2%2BuuCpUdTpff9mKgJaW%2Bvwny%2BLc6O%2BMzZL1YVJzGPC2GMKssQOZRW%2BTOduA98Et3Hz7RO44DKhtyNqImaKDOvs6KoiEAyl4%2FiMkPsFMyHCZbwmeHL4atE6%2FtFD8oepcgW5hridiNieyA6%2FldtbimnlLrFh7IqeL%2BWC4oaobTvIM7VfUOdH3Ed3RVcwVPtTF2bQMDVvzSAuShl%2FCz0T46UxxtA4cYd%2FR1yTL%2FPdlgGAamP0MGU875kDxQKFmWHsX%2BXtWIFU4tuj6cFcAE0M3dCAzNLM8hk4ztkVzE%2Bo8Z0byr1SE%2FUzaO%2B9HYsyfWhJ%2FXNFk9m4QcdpMQvQQXRnzINY8cijnAnDKgaazh9oZpzpkr8bXFUM%2B%2FCQPspf0mJaDDUe3CnXvxhVxWCuf%2BneQKKn9wV67rmzy64g%2FI4ufvd5hTJmMIXsj2ewB9yiHMKULopMC4Q1gO2e0Hj5QiMyIHZfdbDzrZMNSon8Wk5cTTx9QMKgV51ZXu%2Bg1x5jmRcqT%2F0hJ94%2Bi3pzk71y%2Fm8wlN%2FgJja%2FoJIduIQL7bXO4SzsJ5bKXyp%2F%2BAe8zl0IM3U4UVRITpCzMwXYRz6aQZfybLDDxqbTYBjqjARh9h453Xe0JGP%2BRMzCCFWmOTETTayrizxluXPy3tjiNaNLtjnqZHBYvZW70%2BOTqnyzzmrPx%2FQygxbezjHpA0NSwOWnUHDRvYrE6%2BOZZgE7EQW%2FL1Jkq60yWTSXewxsKlLkz0yoqPRwU33QG0aTZUvFmglA3w7wfqc7EWyBUwlAtPtI1h30MUxHUQWOXwkXOkEzwGNv9Ja%2BQruRxwnvhzxlrGS4%3D&X-Amz-Signature=b3870a86d6913ef207038b61733313d6fbfa5047dc73f1e62b8e12e6355e0700&X-Amz-SignedHeaders=host&x-id=PutObject
+2026-11-30 11:47:26 INFO    Write request sent: PATCH https://dev-api-lifeline.newpage.io/clients/259
+2026-11-30 11:47:28 INFO    Write answer: HTTP 200 PATCH https://dev-api-lifeline.newpage.io/clients/259 {'id': '...', 'keka_id': '...', 'code': 'AT1130114702519', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:47:30 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:47:30 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:30 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:47:30 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:31 INFO    TEST CALL [tests/test_client_create.py::test_create_with_all_fields[chromium]]: PASSED
+2026-11-30 11:47:32 INFO    ==================== TEST START: tests/test_client_create.py::test_create_with_mandatory_fields_only[chromium]
+2026-11-30 11:47:33 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:47:33 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:47:33 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:47:37 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:47:37 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:47:38 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:47:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:39 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:40 INFO    Filling the form, attempt 1/3: name='AutoTest Client 11301147408b8' (12 fields)
+2026-11-30 11:47:40 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:47:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:47:50 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/clients
+2026-11-30 11:47:51 INFO    Write answer: HTTP 201 POST https://dev-api-lifeline.newpage.io/clients {'id': '...', 'keka_id': '...', 'code': 'AT11301147404f6', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:47:51 INFO    Create request: status=201 answer={'id': 260, 'keka_id': None, 'code': 'AT11301147404f6', 'name': 'AutoTest Client 11301147408b8', 'address': {}, 'description': None, 'website': 'https://autotest11301147407e7.example.com', 'point_of_c write requests=['POST https://dev-api-lifeline.newpage.io/clients']
+2026-11-30 11:47:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:47:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:53 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:47:54 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:55 INFO    Write request sent: PATCH https://dev-api-lifeline.newpage.io/clients/260
+2026-11-30 11:47:55 INFO    Edit request body sent to the server: {"id":260,"name":"AutoTest Client 11301147408b8","code":"AT11301147404f6","status":"ACTIVE","delivery_manager":1,"account_manager":12,"sales_point_of_contact":52,"domain":2,"client_size":"Small","description":"Edited by automation 1130114753c35","signing_name":"AutoTest Signing 113011474069e","website":"https://autotest11301147407e7.example.com","address":{},"contact_information":[{"id":"1796019473468-0.07205784631574264","name":"","email":""},{"id":"1796019473468-0.15454288628673107","name":"","email":""}],"point_of_contact":{},"planned_start_date":"2026-12-01T00:00:00.000Z","billing_name":"AutoTest Billing 1130114740b3d","billing_address":{},"agreement_highlights":"","is_internal":false}
+2026-11-30 11:47:56 INFO    Write answer: HTTP 200 PATCH https://dev-api-lifeline.newpage.io/clients/260 {'id': '...', 'keka_id': '...', 'code': 'AT11301147404f6', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:47:56 INFO    After Save the app went back to the Clients list
+2026-11-30 11:47:57 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:47:57 INFO    TEST CALL [tests/test_client_create.py::test_create_with_mandatory_fields_only[chromium]]: PASSED
+2026-11-30 11:47:57 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:47:57 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:47:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D
+2026-11-30 11:47:58 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_text_fields[chromium]
+2026-11-30 11:47:59 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:47:59 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:47:59 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:48:02 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:48:02 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:48:03 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:04 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:48:04 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:04 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:05 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:05 INFO    Filling the form, attempt 1/3: name='AutoTest Client 11301148053da' (12 fields)
+2026-11-30 11:48:05 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:05 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:06 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:06 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:48:15 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/clients
+2026-11-30 11:48:17 INFO    Write answer: HTTP 201 POST https://dev-api-lifeline.newpage.io/clients {'id': '...', 'keka_id': '...', 'code': 'AT1130114805a3c', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:48:17 INFO    Create request: status=201 answer={'id': 261, 'keka_id': None, 'code': 'AT1130114805a3c', 'name': 'AutoTest Client 11301148053da', 'address': {}, 'description': None, 'website': 'https://autotest1130114805018.example.com', 'point_of_c write requests=['POST https://dev-api-lifeline.newpage.io/clients']
+2026-11-30 11:48:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:48:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:48:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:21 INFO    Write request sent: PATCH https://dev-api-lifeline.newpage.io/clients/261
+2026-11-30 11:48:21 INFO    Edit request body sent to the server: {"id":261,"name":"AutoTest Client 11301148053da","code":"AT1130114805a3c","status":"ACTIVE","delivery_manager":1,"account_manager":12,"sales_point_of_contact":52,"domain":2,"client_size":"Small","description":"Edited by automation 1130114819fc8","signing_name":"AutoTest Signing 1130114819b37","website":"https://autotest1130114805018.example.com","address":{},"contact_information":[{"id":"1796019498719-0.939116163665187","name":"","email":""},{"id":"1796019498719-0.2784210375793307","name":"","email":""}],"point_of_contact":{},"planned_start_date":"2026-12-01T00:00:00.000Z","billing_name":"AutoTest Billing 1130114819545","billing_address":{},"agreement_highlights":"","is_internal":false}
+2026-11-30 11:48:21 INFO    Write answer: HTTP 200 PATCH https://dev-api-lifeline.newpage.io/clients/261 {'id': '...', 'keka_id': '...', 'code': 'AT1130114805a3c', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:48:21 INFO    After Save the app went back to the Clients list
+2026-11-30 11:48:22 INFO    TEST CALL [tests/test_client_create.py::test_edit_text_fields[chromium]]: PASSED
+2026-11-30 11:48:23 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:23 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:48:23 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:48:23 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_status[chromium]
+2026-11-30 11:48:24 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:48:24 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:48:24 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:48:27 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:48:28 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:48:29 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:29 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:30 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:30 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:48:30 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:31 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:31 INFO    Filling the form, attempt 1/3: name='AutoTest Client 1130114831312' (12 fields)
+2026-11-30 11:48:31 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:32 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:32 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:48:41 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/clients
+2026-11-30 11:48:43 INFO    Write answer: HTTP 201 POST https://dev-api-lifeline.newpage.io/clients {'id': '...', 'keka_id': '...', 'code': 'AT11301148315ec', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:48:43 INFO    Create request: status=201 answer={'id': 262, 'keka_id': None, 'code': 'AT11301148315ec', 'name': 'AutoTest Client 1130114831312', 'address': {}, 'description': None, 'website': 'https://autotest1130114831431.example.com', 'point_of_c write requests=['POST https://dev-api-lifeline.newpage.io/clients']
+2026-11-30 11:48:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:45 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:48:45 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:48:45 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:49 INFO    Write request sent: PATCH https://dev-api-lifeline.newpage.io/clients/262
+2026-11-30 11:48:49 INFO    Edit request body sent to the server: {"id":262,"name":"AutoTest Client 1130114831312","code":"AT11301148315ec","status":"ONBOARDING","delivery_manager":1,"account_manager":12,"sales_point_of_contact":52,"domain":2,"client_size":"Small","signing_name":"AutoTest Signing 1130114831b2c","website":"https://autotest1130114831431.example.com","address":{},"contact_information":[{"id":"1796019525202-0.9591521065256537","name":"","email":""},{"id":"1796019525202-0.07152361955873388","name":"","email":""}],"point_of_contact":{},"planned_start_date":"2026-12-01T00:00:00.000Z","billing_name":"AutoTest Billing 11301148318bd","billing_address":{},"agreement_highlights":"","is_internal":false}
+2026-11-30 11:48:50 INFO    Write answer: HTTP 200 PATCH https://dev-api-lifeline.newpage.io/clients/262 {'id': '...', 'keka_id': '...', 'code': 'AT11301148315ec', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:48:50 INFO    After Save the app went back to the Clients list
+2026-11-30 11:48:52 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:52 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:48:52 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:48:52 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:52 INFO    TEST CALL [tests/test_client_create.py::test_edit_status[chromium]]: PASSED
+2026-11-30 11:48:53 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_mandatory_field_cannot_be_emptied[chromium]
+2026-11-30 11:48:54 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:48:54 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:48:54 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:48:57 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:48:57 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:48:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:48:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:48:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:48:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:00 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:01 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:01 INFO    Filling the form, attempt 1/3: name='AutoTest Client 113011490108e' (12 fields)
+2026-11-30 11:49:02 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:02 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:49:11 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/clients
+2026-11-30 11:49:13 INFO    Write answer: HTTP 201 POST https://dev-api-lifeline.newpage.io/clients {'id': '...', 'keka_id': '...', 'code': 'AT1130114901dd8', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:49:13 INFO    Create request: status=201 answer={'id': 263, 'keka_id': None, 'code': 'AT1130114901dd8', 'name': 'AutoTest Client 113011490108e', 'address': {}, 'description': None, 'website': 'https://autotest1130114901961.example.com', 'point_of_c write requests=['POST https://dev-api-lifeline.newpage.io/clients']
+2026-11-30 11:49:14 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:15 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:49:15 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:49:15 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:49:19 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:19 INFO    TEST CALL [tests/test_client_create.py::test_edit_mandatory_field_cannot_be_emptied[chromium]]: PASSED
+2026-11-30 11:49:20 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_leave_without_save_does_not_save[chromium]
+2026-11-30 11:49:21 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:49:21 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:49:21 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:49:24 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:49:24 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:49:25 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:49:26 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:27 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:27 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:27 INFO    Filling the form, attempt 1/3: name='AutoTest Client 113011492709f' (12 fields)
+2026-11-30 11:49:28 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:29 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:49:37 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/clients
+2026-11-30 11:49:39 INFO    Write answer: HTTP 201 POST https://dev-api-lifeline.newpage.io/clients {'id': '...', 'keka_id': '...', 'code': 'AT1130114927eac', 'name': '...', 'address': '...', 'description': '...', 'website': '...', 'point_of_contact': '...', 'signing_name': '...', 'contact_informati
+2026-11-30 11:49:39 INFO    Create request: status=201 answer={'id': 264, 'keka_id': None, 'code': 'AT1130114927eac', 'name': 'AutoTest Client 113011492709f', 'address': {}, 'description': None, 'website': 'https://autotest1130114927f63.example.com', 'point_of_c write requests=['POST https://dev-api-lifeline.newpage.io/clients']
+2026-11-30 11:49:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=domain [{"id":2,"type":"domain","key":"HC","value":"Health Care","parent_id":null},{"id":3,"type":"domain",
+2026-11-30 11:49:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:49:41 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:43 INFO    TEST CALL [tests/test_client_create.py::test_edit_leave_without_save_does_not_save[chromium]]: PASSED
+2026-11-30 11:49:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:44 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:49:44 INFO    ==================== TEST START: tests/test_client_create.py::test_cancel_returns_to_clients_list[chromium]
+2026-11-30 11:49:45 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:49:45 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:49:45 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:49:48 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:49:48 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:49:49 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:49:50 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:51 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:51 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:51 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:52 INFO    TEST CALL [tests/test_client_create.py::test_cancel_returns_to_clients_list[chromium]]: PASSED
+2026-11-30 11:49:52 INFO    ==================== TEST START: tests/test_clients_filter.py::test_filter_clients_by_delivery_manager[chromium]
+2026-11-30 11:49:53 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:49:53 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:49:53 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:49:56 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:49:56 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:49:57 INFO    Filter attempt 1/3: Delivery Manager = Zeba Bhaktiyar
+2026-11-30 11:49:57 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=skills&range=%5B0%2C299%5D&sort=[%22key%22,%22ASC%22] [{"id":302,"type":"skills","key":"ADOBE AEM","value":"ADOBE AEM","parent_id":null},{"id":303,"type":
+2026-11-30 11:49:58 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=country&range=[0,400]&sort=%5B%22value%22%2C%22ASC%22%5D [{"id":29,"type":"country","key":"AU","value":"Australia","parent_id":null},{"id":44,"type":"country
+2026-11-30 11:49:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:49:59 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:50:00 INFO    Filter: found the Delivery Manager dropdown by its name
+2026-11-30 11:50:00 INFO    Lookup answer: HTTP 200 GET https://dev-api-lifeline.newpage.io/lookup?type=reports_status [{"id":9,"type":"reports_status","key":"Green","value":"Green","parent_id":null},{"id":10,"type":"re
+2026-11-30 11:50:01 INFO    Filter: the dropdown offers ['Ashish Sharma', 'Kaushik Sarkar', 'Sahaj Gupta', 'Zeba Bhaktiyar']
+2026-11-30 11:50:01 INFO    Filter OK: selected 'Zeba Bhaktiyar'
+2026-11-30 11:50:06 INFO    TEST CALL [tests/test_clients_filter.py::test_filter_clients_by_delivery_manager[chromium]]: PASSED
+2026-11-30 11:50:07 INFO    ==================== TEST START: tests/test_login_dashboard.py::test_login_lands_on_dashboard[chromium]
+2026-11-30 11:50:08 INFO    Login attempt 1/3 as 'zeba.baqtiyar@newpage.io' (page: https://dev-lifeline.newpage.io/)
+2026-11-30 11:50:08 INFO    Login: both boxes show what was typed = True
+2026-11-30 11:50:08 INFO    Write request sent: POST https://dev-api-lifeline.newpage.io/oauth/login
+2026-11-30 11:50:11 INFO    Write answer: HTTP 200 POST https://dev-api-lifeline.newpage.io/oauth/login {'token': '...', 'permissions': '...'}
+2026-11-30 11:50:11 INFO    Login OK -> https://dev-lifeline.newpage.io/#/dashboard/clients
+2026-11-30 11:50:11 INFO    TEST CALL [tests/test_login_dashboard.py::test_login_lands_on_dashboard[chromium]]: PASSED

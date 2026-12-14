@@ -1,0 +1,6 @@
+pytest>=8.0
+pytest-playwright>=0.5
+pytest-html>=4.1
+python-dotenv>=1.0
+pytest-xdist
+pytest-rerunfailures>=3.5

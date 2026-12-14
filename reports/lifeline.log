@@ -1,0 +1,52 @@
+2026-11-30 11:42:28 INFO    ==================== TEST START: tests/test_client_create.py::test_create_form_has_all_fields[chromium]
+2026-11-30 11:42:41 INFO    TEST CALL [tests/test_client_create.py::test_create_form_has_all_fields[chromium]]: PASSED
+2026-11-30 11:42:41 INFO    ==================== TEST START: tests/test_client_create.py::test_status_dropdown_options[chromium]
+2026-11-30 11:42:52 INFO    TEST CALL [tests/test_client_create.py::test_status_dropdown_options[chromium]]: PASSED
+2026-11-30 11:42:52 INFO    ==================== TEST START: tests/test_client_create.py::test_empty_submit_flags_all_mandatory_fields[chromium]
+2026-11-30 11:43:01 INFO    TEST CALL [tests/test_client_create.py::test_empty_submit_flags_all_mandatory_fields[chromium]]: PASSED
+2026-11-30 11:43:02 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Name]
+2026-11-30 11:43:19 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Name]]: PASSED
+2026-11-30 11:43:20 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Code]
+2026-11-30 11:43:37 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Code]]: PASSED
+2026-11-30 11:43:38 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Status]
+2026-11-30 11:43:53 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Status]]: PASSED
+2026-11-30 11:43:54 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Size]
+2026-11-30 11:44:10 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Client Size]]: PASSED
+2026-11-30 11:44:10 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Industry]
+2026-11-30 11:44:26 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Industry]]: PASSED
+2026-11-30 11:44:27 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Website]
+2026-11-30 11:44:43 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Website]]: PASSED
+2026-11-30 11:44:44 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Signing Name]
+2026-11-30 11:45:01 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Signing Name]]: PASSED
+2026-11-30 11:45:02 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Planned Start Date]
+2026-11-30 11:45:20 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Planned Start Date]]: PASSED
+2026-11-30 11:45:21 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Newpage Account Manager]
+2026-11-30 11:45:35 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Newpage Account Manager]]: PASSED
+2026-11-30 11:45:36 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Delivery Manager]
+2026-11-30 11:45:52 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Delivery Manager]]: PASSED
+2026-11-30 11:45:53 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Sales POC]
+2026-11-30 11:46:08 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Sales POC]]: PASSED
+2026-11-30 11:46:09 INFO    ==================== TEST START: tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Billing Name]
+2026-11-30 11:46:25 INFO    TEST CALL [tests/test_client_create.py::test_each_mandatory_field_is_enforced[chromium-Billing Name]]: PASSED
+2026-11-30 11:46:26 INFO    ==================== TEST START: tests/test_client_create.py::test_description_max_length[chromium]
+2026-11-30 11:46:44 INFO    TEST CALL [tests/test_client_create.py::test_description_max_length[chromium]]: PASSED
+2026-11-30 11:46:44 INFO    ==================== TEST START: tests/test_client_create.py::test_attachment_shows_file_name[chromium]
+2026-11-30 11:46:54 INFO    TEST CALL [tests/test_client_create.py::test_attachment_shows_file_name[chromium]]: PASSED
+2026-11-30 11:46:55 INFO    ==================== TEST START: tests/test_client_create.py::test_create_with_all_fields[chromium]
+2026-11-30 11:47:31 INFO    TEST CALL [tests/test_client_create.py::test_create_with_all_fields[chromium]]: PASSED
+2026-11-30 11:47:32 INFO    ==================== TEST START: tests/test_client_create.py::test_create_with_mandatory_fields_only[chromium]
+2026-11-30 11:47:57 INFO    TEST CALL [tests/test_client_create.py::test_create_with_mandatory_fields_only[chromium]]: PASSED
+2026-11-30 11:47:58 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_text_fields[chromium]
+2026-11-30 11:48:22 INFO    TEST CALL [tests/test_client_create.py::test_edit_text_fields[chromium]]: PASSED
+2026-11-30 11:48:23 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_status[chromium]
+2026-11-30 11:48:52 INFO    TEST CALL [tests/test_client_create.py::test_edit_status[chromium]]: PASSED
+2026-11-30 11:48:53 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_mandatory_field_cannot_be_emptied[chromium]
+2026-11-30 11:49:19 INFO    TEST CALL [tests/test_client_create.py::test_edit_mandatory_field_cannot_be_emptied[chromium]]: PASSED
+2026-11-30 11:49:20 INFO    ==================== TEST START: tests/test_client_create.py::test_edit_leave_without_save_does_not_save[chromium]
+2026-11-30 11:49:43 INFO    TEST CALL [tests/test_client_create.py::test_edit_leave_without_save_does_not_save[chromium]]: PASSED
+2026-11-30 11:49:44 INFO    ==================== TEST START: tests/test_client_create.py::test_cancel_returns_to_clients_list[chromium]
+2026-11-30 11:49:52 INFO    TEST CALL [tests/test_client_create.py::test_cancel_returns_to_clients_list[chromium]]: PASSED
+2026-11-30 11:49:52 INFO    ==================== TEST START: tests/test_clients_filter.py::test_filter_clients_by_delivery_manager[chromium]
+2026-11-30 11:50:06 INFO    TEST CALL [tests/test_clients_filter.py::test_filter_clients_by_delivery_manager[chromium]]: PASSED
+2026-11-30 11:50:07 INFO    ==================== TEST START: tests/test_login_dashboard.py::test_login_lands_on_dashboard[chromium]
+2026-11-30 11:50:11 INFO    TEST CALL [tests/test_login_dashboard.py::test_login_lands_on_dashboard[chromium]]: PASSED
