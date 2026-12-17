@@ -39,7 +39,7 @@ jobs:
       run: playwright install --with-deps chromium
 
     - name: Run UI tests
-      run: pytest -n 1 --reruns 1
+      run: pytest -n 1 --reruns 1 --video off`
 
     - name: Upload reports
       if: always()                # also upload when tests fail, which is when you need them

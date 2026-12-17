@@ -77,14 +77,24 @@ def credentials():
 
 
 # ---------------- browser window ----------------
-@pytest.fixture(scope="session")
-def browser_type_launch_args(browser_type_launch_args):
-    return {**browser_type_launch_args, "args": ["--start-maximized"]}
+# Headed (you watch it): maximised window, page uses the whole screen.
+# Headless (GitHub / no --headed): there is no screen, so Chromium's window is only 800x600 and the page
+# switches to its small-screen layout (the Create button can disappear). A fixed big size avoids that.
+HEADLESS_SIZE = {"width": 1920, "height": 1080}
 
 
 @pytest.fixture(scope="session")
-def browser_context_args(browser_context_args):
-    return {**browser_context_args, "no_viewport": True}
+def browser_type_launch_args(browser_type_launch_args, pytestconfig):
+    if pytestconfig.getoption("headed"):
+        return {**browser_type_launch_args, "args": ["--start-maximized"]}
+    return browser_type_launch_args
+
+
+@pytest.fixture(scope="session")
+def browser_context_args(browser_context_args, pytestconfig):
+    if pytestconfig.getoption("headed"):
+        return {**browser_context_args, "no_viewport": True}
+    return {**browser_context_args, "viewport": HEADLESS_SIZE}
 
 
 @pytest.fixture
