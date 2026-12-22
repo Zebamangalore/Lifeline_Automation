@@ -129,6 +129,18 @@ def log_bad_responses(page):
     page.on("requestfailed", on_failed)
     page.on("response", on_response)
 
+    # Browser console: errors and warnings only. A request that dies with net::ERR_FAILED usually has the
+    # real reason here, e.g. "blocked by CORS policy" (the server answered with an error but without CORS headers).
+    def on_console(msg):
+        if msg.type in ("error", "warning"):
+            log.warning("Browser console %s: %s", msg.type, " ".join(msg.text.split())[:300])
+
+    def on_page_error(error):
+        log.warning("Browser JavaScript error: %s", " ".join(str(error).split())[:300])
+
+    page.on("console", on_console)
+    page.on("pageerror", on_page_error)
+
 
 def pending_writes(page) -> list:
     """Write requests (login, save ...) that were sent but the server has NOT answered yet."""
