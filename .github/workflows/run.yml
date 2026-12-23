@@ -12,7 +12,7 @@ on:
           - smoke
           - regression
           - all
-        default: smoke
+        default: all
 
 permissions:
   contents: read
@@ -46,8 +46,9 @@ jobs:
     - name: Install Playwright browser
       run: playwright install --with-deps chromium
 
-    - name: Run ${{ env.MARKER }} tests
+    - name: Run tests (tag = ${{ env.MARKER }})
       run: |
+        echo "Running tag: $MARKER"
         if [ "$MARKER" = "all" ]; then
           pytest -n 1 --reruns 1 --video off
         else
