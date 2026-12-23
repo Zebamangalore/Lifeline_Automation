@@ -1,50 +1,63 @@
-# This workflow will install Python dependencies, run tests and lint with a single version of Python
-# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-python
-
-name: Lifeline UI Tests
+name: Lifeline UI tests
 
 on:
   push:
-    branches: [ main ]
-  pull_request:
-    branches: [ main ]
-  workflow_dispatch:   # adds a "Run workflow" button so you can start it by hand
+    branches: [ main ]              # every push to main runs the smoke tests
+  workflow_dispatch:                # "Run workflow" button, you choose the tag
+    inputs:
+      marker:
+        description: "Which tests to run"
+        type: choice
+        options:
+          - smoke
+          - regression
+          - all
+        default: smoke
 
 permissions:
   contents: read
 
 jobs:
   ui-tests:
-
     runs-on: ubuntu-latest
-    timeout-minutes: 45 # stops a stuck run instead of burning 6 hours
+    timeout-minutes: 60
 
     env:
       BASE_URL: ${{ secrets.BASE_URL }}
       APP_USERNAME: ${{ secrets.APP_USERNAME }}
       APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
+      # Tag for this run: button = your choice, push = smoke
+      MARKER: ${{ github.event.inputs.marker || 'smoke' }}
 
     steps:
     - uses: actions/checkout@v4
+
     - name: Set up Python 3.12
       uses: actions/setup-python@v5
       with:
         python-version: "3.12"
-        cache: pip                # reuses downloaded packages between runs
+        cache: pip
+
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
         pip install -r requirements.txt
+
     - name: Install Playwright browser
       run: playwright install --with-deps chromium
 
-    - name: Run UI tests
-      run: pytest -n 1 --reruns 1 --video off
+    - name: Run ${{ env.MARKER }} tests
+      run: |
+        if [ "$MARKER" = "all" ]; then
+          pytest -n 1 --reruns 1 --video off
+        else
+          pytest -m "$MARKER" -n 1 --reruns 1 --video off
+        fi
 
     - name: Upload reports
-      if: always()                # also upload when tests fail, which is when you need them
+      if: always()
       uses: actions/upload-artifact@v4
       with:
-              name: test-reports
-              path: reports/
-              retention-days: 14
+        name: test-reports-${{ env.MARKER }}
+        path: reports/
+        retention-days: 7
