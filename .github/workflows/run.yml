@@ -27,7 +27,7 @@ jobs:
       APP_USERNAME: ${{ secrets.APP_USERNAME }}
       APP_PASSWORD: ${{ secrets.APP_PASSWORD }}
       # Tag for this run: button = your choice, push = smoke
-      MARKER: ${{ github.event.inputs.marker || 'smoke' }}
+      MARKER: ${{ github.event.inputs.marker || 'all' }}
 
     steps:
     - uses: actions/checkout@v4
